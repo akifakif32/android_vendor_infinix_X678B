@@ -234,7 +234,6 @@ PRODUCT_COPY_FILES += \
     vendor/infinix/X678B/proprietary/vendor/etc/init/android.hardware.gnss-service.mediatek.rc:$(TARGET_COPY_OUT_VENDOR)/etc/init/android.hardware.gnss-service.mediatek.rc \
     vendor/infinix/X678B/proprietary/vendor/etc/init/android.hardware.graphics.allocator@4.0-service-mediatek.rc:$(TARGET_COPY_OUT_VENDOR)/etc/init/android.hardware.graphics.allocator@4.0-service-mediatek.rc \
     vendor/infinix/X678B/proprietary/vendor/etc/init/android.hardware.neuralnetworks-shim-service-mtk.rc:$(TARGET_COPY_OUT_VENDOR)/etc/init/android.hardware.neuralnetworks-shim-service-mtk.rc \
-    vendor/infinix/X678B/proprietary/vendor/etc/init/android.hardware.secure_element@1.2-service-mediatek.rc:$(TARGET_COPY_OUT_VENDOR)/etc/init/android.hardware.secure_element@1.2-service-mediatek.rc \
     vendor/infinix/X678B/proprietary/vendor/etc/init/android.hardware.security.keymint-service.trustonic.rc:$(TARGET_COPY_OUT_VENDOR)/etc/init/android.hardware.security.keymint-service.trustonic.rc \
     vendor/infinix/X678B/proprietary/vendor/etc/init/camerahalserver.rc:$(TARGET_COPY_OUT_VENDOR)/etc/init/camerahalserver.rc \
     vendor/infinix/X678B/proprietary/vendor/etc/init/dts.rc:$(TARGET_COPY_OUT_VENDOR)/etc/init/dts.rc \
@@ -268,7 +267,6 @@ PRODUCT_COPY_FILES += \
     vendor/infinix/X678B/proprietary/vendor/etc/init/nvram_daemon.rc:$(TARGET_COPY_OUT_VENDOR)/etc/init/nvram_daemon.rc \
     vendor/infinix/X678B/proprietary/vendor/etc/init/tee.rc:$(TARGET_COPY_OUT_VENDOR)/etc/init/tee.rc \
     vendor/infinix/X678B/proprietary/vendor/etc/init/tetheroffloadservice.rc:$(TARGET_COPY_OUT_VENDOR)/etc/init/tetheroffloadservice.rc \
-    vendor/infinix/X678B/proprietary/vendor/etc/init/tnev.rc:$(TARGET_COPY_OUT_VENDOR)/etc/init/tnev.rc \
     vendor/infinix/X678B/proprietary/vendor/etc/init/trustonic.mc_kmsetkey_ca.rc:$(TARGET_COPY_OUT_VENDOR)/etc/init/trustonic.mc_kmsetkey_ca.rc \
     vendor/infinix/X678B/proprietary/vendor/etc/init/trustonic.rc:$(TARGET_COPY_OUT_VENDOR)/etc/init/trustonic.rc \
     vendor/infinix/X678B/proprietary/vendor/etc/init/v3avpud.rc:$(TARGET_COPY_OUT_VENDOR)/etc/init/v3avpud.rc \
@@ -297,8 +295,6 @@ PRODUCT_COPY_FILES += \
     vendor/infinix/X678B/proprietary/vendor/etc/thermal/thermal_policy_00.conf:$(TARGET_COPY_OUT_VENDOR)/etc/thermal/thermal_policy_00.conf \
     vendor/infinix/X678B/proprietary/vendor/etc/thermal/thermal_policy_02.conf:$(TARGET_COPY_OUT_VENDOR)/etc/thermal/thermal_policy_02.conf \
     vendor/infinix/X678B/proprietary/vendor/etc/thermal/thermal_policy_08.conf:$(TARGET_COPY_OUT_VENDOR)/etc/thermal/thermal_policy_08.conf \
-    vendor/infinix/X678B/proprietary/vendor/etc/tran_camprofiles.xml:$(TARGET_COPY_OUT_VENDOR)/etc/tran_camprofiles.xml \
-    vendor/infinix/X678B/proprietary/vendor/etc/trancam_filelock.json:$(TARGET_COPY_OUT_VENDOR)/etc/trancam_filelock.json \
     vendor/infinix/X678B/proprietary/vendor/etc/vendor-apns-conf.xml:$(TARGET_COPY_OUT_VENDOR)/etc/vendor-apns-conf.xml \
     vendor/infinix/X678B/proprietary/vendor/etc/virtual-spn-conf-by-efgid1.xml:$(TARGET_COPY_OUT_VENDOR)/etc/virtual-spn-conf-by-efgid1.xml \
     vendor/infinix/X678B/proprietary/vendor/etc/virtual-spn-conf-by-efpnn.xml:$(TARGET_COPY_OUT_VENDOR)/etc/virtual-spn-conf-by-efpnn.xml \
@@ -429,7 +425,6 @@ PRODUCT_PACKAGES += \
     libgz_uree \
     libhevce_sb.ca7.android \
     libipsec_ims_shr \
-    libtneclient \
     libvcodec_oal \
     libvcodecdrv_header_stub \
     libverno \
@@ -695,12 +690,9 @@ PRODUCT_PACKAGES += \
     libNoFpsActor \
     libOpenCL \
     libSQLiteModule_VER_ALL \
-    libTranExtImgThread \
-    libTranVideoFilter \
     lib_iir \
     lib_speech_enh \
     libaal_cust \
-    libaal_key \
     libaal_mtk \
     libaibld \
     libalsautils-v31 \
@@ -877,10 +869,6 @@ PRODUCT_PACKAGES += \
     libsysenv \
     libtflite_mtk_vendor \
     libtlcWidevineModularDrm \
-    libtnev \
-    libtrancamJsonConvertor \
-    libtrancam_filelockmgr \
-    libtranssion_forkexecwrap \
     libtrm \
     libudf \
     liburee_meta_drmkeyinstall \
@@ -895,7 +883,7 @@ PRODUCT_PACKAGES += \
     libvow_ap_test_nn \
     libvpu \
     libvpu5 \
-    libwifi-hal-mtk \
+    libwpa_client \
     libwpfa \
     libwvhidl \
     libwvdrmengine \
@@ -989,36 +977,6 @@ PRODUCT_PACKAGES += \
     libSonyIMX386PdafLibraryWrapper \
     libSonyIMX519PdafLibrary \
     libSonyIMX519PdafLibraryWrapper \
-    libTranASD \
-    libTranArcFilter \
-    libTranArcFlashNew \
-    libTranArcHDR \
-    libTranArcLLHDR \
-    libTranArcLowLight \
-    libTranArcNightHawk \
-    libTranAutoColorLevel \
-    libTranBefMakeup \
-    libTranColorEnhance \
-    libTranDenoise \
-    libTranExtImgProc \
-    libTranEyeDetect \
-    libTranGenderDetect \
-    libTranHumanLight \
-    libTranITDFaceBeauty \
-    libTranMSFilter \
-    libTranMagicSky \
-    libTranMegDualDepth \
-    libTranMegDualDepthtoBokeh \
-    libTranMegDualRefocus \
-    libTranPlatHW \
-    libTranSTPRRepair \
-    libTranSTSingleBlur \
-    libTranSlimBody \
-    libTranSmartDetection \
-    libTranSuperResolution \
-    libTranUndistort \
-    libTran_Log \
-    libTran_mtkPowerAPI \
     libWaterMarkProc \
     lib_sr_indep_ocl \
     libaaa_ltm \
@@ -1204,7 +1162,6 @@ PRODUCT_PACKAGES += \
     libtflite_native_gainference \
     libtflite_native_inference \
     libtflite_native_seginference \
-    libtranssion_bodybeauty \
     libtranssion_cal \
     libundistort_64 \
     libvainr_model \
@@ -1285,7 +1242,6 @@ PRODUCT_PACKAGES += \
     vendor.mediatek.hardware.pq@2.7 \
     vendor.mediatek.hardware.pq@2.8 \
     vendor.mediatek.hardware.pq@2.9 \
-    vendor.transsion.hardware.tne.tneengine@1.0 \
     vendor.trustonic.tee.tui@1.0 \
     vendor.trustonic.tee@1.0 \
     vendor.trustonic.tee@1.1 \
@@ -1363,7 +1319,6 @@ PRODUCT_PACKAGES += \
     android.hardware.drm@1.4-service.widevine \
     android.hardware.gnss-service.mediatek \
     android.hardware.neuralnetworks-shim-service-mtk \
-    android.hardware.secure_element@1.2-service-mediatek \
     android.hardware.security.keymint-service.trustonic \
     android.hardware.graphics.allocator@4.0-service-mediatek.mt6789 \
     camerahalserver \
@@ -1374,7 +1329,6 @@ PRODUCT_PACKAGES += \
     vendor.mediatek.hardware.mms@1.6-service \
     vendor.mediatek.hardware.nvram@1.1-service \
     vendor.mediatek.hardware.pq@2.2-service \
-    vendor.tne@1.0-service \
     vendor.trustonic.tee@1.1-service \
     vtservice_hidl \
     kmsetkey_ca.trustonic \
@@ -1516,36 +1470,6 @@ PRODUCT_PACKAGES += \
     vendor_lib64_libSonyIMX386PdafLibraryWrapper_so \
     vendor_lib64_libSonyIMX519PdafLibrary_so \
     vendor_lib64_libSonyIMX519PdafLibraryWrapper_so \
-    vendor_lib64_libTranASD_so \
-    vendor_lib64_libTranArcFilter_so \
-    vendor_lib64_libTranArcFlashNew_so \
-    vendor_lib64_libTranArcHDR_so \
-    vendor_lib64_libTranArcLLHDR_so \
-    vendor_lib64_libTranArcLowLight_so \
-    vendor_lib64_libTranArcNightHawk_so \
-    vendor_lib64_libTranAutoColorLevel_so \
-    vendor_lib64_libTranBefMakeup_so \
-    vendor_lib64_libTranColorEnhance_so \
-    vendor_lib64_libTranDenoise_so \
-    vendor_lib64_libTranExtImgProc_so \
-    vendor_lib64_libTranEyeDetect_so \
-    vendor_lib64_libTranGenderDetect_so \
-    vendor_lib64_libTranHumanLight_so \
-    vendor_lib64_libTranITDFaceBeauty_so \
-    vendor_lib64_libTranMSFilter_so \
-    vendor_lib64_libTranMagicSky_so \
-    vendor_lib64_libTranMegDualDepth_so \
-    vendor_lib64_libTranMegDualDepthtoBokeh_so \
-    vendor_lib64_libTranMegDualRefocus_so \
-    vendor_lib64_libTranPlatHW_so \
-    vendor_lib64_libTranSTPRRepair_so \
-    vendor_lib64_libTranSTSingleBlur_so \
-    vendor_lib64_libTranSlimBody_so \
-    vendor_lib64_libTranSmartDetection_so \
-    vendor_lib64_libTranSuperResolution_so \
-    vendor_lib64_libTranUndistort_so \
-    vendor_lib64_libTran_Log_so \
-    vendor_lib64_libTran_mtkPowerAPI_so \
     vendor_lib64_libWaterMarkProc_so \
     vendor_lib64_lib_sr_indep_ocl_so \
     vendor_lib64_libaaa_ltm_so \
@@ -1732,7 +1656,6 @@ PRODUCT_PACKAGES += \
     vendor_lib64_libtflite_native_gainference_so \
     vendor_lib64_libtflite_native_inference_so \
     vendor_lib64_libtflite_native_seginference_so \
-    vendor_lib64_libtranssion_bodybeauty_so \
     vendor_lib64_libtranssion_cal_so \
     vendor_lib64_libundistort_64_so \
     vendor_lib64_libvainr_model_so \
